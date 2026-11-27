@@ -60,7 +60,7 @@ This is a last-reading display, not live polling. Usage changes elsewhere appear
 ### Subscription period
 
 - **Codex**: the end of the current period comes from the `id_token` that Codex stores in `~/.codex/auth.json` (`chatgpt_subscription_active_until`). It is decoded locally and nothing is sent. It updates when Codex renews its sign-in, so just after a renewal it can briefly show "period ended".
-- **Claude**: renewal dates and subscription status are not exported. Enter the date shown at claude.ai ? Settings ? Billing once, with **AI Usage: Set Claude Renewal Date** or `aiUsage.claude.renewsOn`. Later renewals roll forward monthly (or yearly, see `aiUsage.claude.billingCycle`). The extension does not request the OAuth profile endpoint.
+- **Claude**: renewal dates and subscription status are not exported. Enter the date shown at claude.ai → Settings → Billing once, with **AI Usage: Set Claude Renewal Date** or `aiUsage.claude.renewsOn`. Later renewals roll forward monthly (or yearly, see `aiUsage.claude.billingCycle`). The extension does not request the OAuth profile endpoint.
 
 ### Security
 
